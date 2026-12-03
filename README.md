@@ -17,13 +17,13 @@ dependencies on the control node or target.
 
 ## Supported Ansible Versions
 
-This collection is tested against the stable-2.18, stable-2.19,
-stable-2.20, stable-2.21, and devel branches of ansible-core. Other
+This collection is tested against the stable-2.18, stable-2.20,
+stable-2.21, stable-2.22, and devel branches of ansible-core. Other
 versions may or may not work.
 
 ## Supported OpenBao Versions
 
-This collection is tested against OpenBao 2.5.x. Other versions may or
+This collection is tested against OpenBao 2.6.x. Other versions may or
 may not work.
 
 Some plugin interfaces include features that were originally specific

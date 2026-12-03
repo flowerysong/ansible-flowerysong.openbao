@@ -1,6 +1,6 @@
 - name: Fetch OpenBao tarball
   ansible.builtin.get_url:
-    url: https://github.com/openbao/openbao/releases/download/v{{ openbao_version }}/bao_{{ openbao_version }}_{{ test_platform }}_{{ test_arch }}.tar.gz
+    url: https://github.com/openbao/openbao/releases/download/v{{ openbao_version }}/openbao_{{ openbao_version }}_{{ test_platform }}_{{ test_arch }}.tar.gz
     # FIXME: This is a bit hacky
     dest: "{{ output_dir }}/../bao.tar.gz"
 

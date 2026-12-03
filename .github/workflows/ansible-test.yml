@@ -54,15 +54,16 @@ jobs:
       fail-fast: false
       matrix:
         python_version:
-          - 3.12
+          - 3.14
         ansible_version:
-          - stable-2.18
-          - stable-2.19
           - stable-2.20
           - stable-2.21
+          - stable-2.22
         include:
+          - ansible_version: stable-2.18
+            python_version: 3.12
           - ansible_version: devel
-            python_version: 3.14
+            python_version: 3.15
     runs-on: ubuntu-latest
     steps:
       - name: Set up Python
@@ -94,25 +95,21 @@ jobs:
       fail-fast: false
       matrix:
         python_version:
-          - 3.12
           - 3.13
+          - 3.14
         ansible_version:
-          - stable-2.18
-          - stable-2.19
           - stable-2.20
           - stable-2.21
+          - stable-2.22
         openbao_version:
-          - 2.5.5
+          - 2.6.6
         include:
           - python_version: 3.11
             ansible_version: stable-2.18
-            openbao_version: 2.5.5
-          - python_version: 3.14
-            ansible_version: stable-2.21
-            openbao_version: 2.5.5
-          - python_version: 3.14
+            openbao_version: 2.6.6
+          - python_version: 3.15
             ansible_version: devel
-            openbao_version: 2.5.5
+            openbao_version: 2.6.6
     runs-on: ubuntu-latest
     steps:
       - name: Set up Python
