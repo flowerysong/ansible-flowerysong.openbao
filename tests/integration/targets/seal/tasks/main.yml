@@ -2,6 +2,7 @@
     name: setup_openbao
 
 - environment:
+    # Use the legacy names to make sure they still work
     VAULT_ADDR: "{{ openbao_addr }}"
     VAULT_TOKEN: "{{ openbao_root_token }}"
   block:

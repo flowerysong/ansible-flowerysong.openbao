@@ -20,10 +20,10 @@ def openbao_argument_spec():
     return dict(
         openbao_addr=dict(
             default='https://localhost:8200',
-            fallback=(env_fallback, ['VAULT_ADDR']),
+            fallback=(env_fallback, ['BAO_ADDR', 'VAULT_ADDR']),
         ),
         token=dict(
-            fallback=(env_fallback, ['VAULT_TOKEN']),
+            fallback=(env_fallback, ['BAO_TOKEN', 'VAULT_TOKEN']),
             no_log=True,
         ),
         namespace=dict(),
@@ -32,11 +32,11 @@ def openbao_argument_spec():
         validate_certs=dict(type='bool', default=True),
         client_cert=dict(
             type='path',
-            fallback=(env_fallback, ['VAULT_CLIENT_CERT']),
+            fallback=(env_fallback, ['BAO_CLIENT_CERT', 'VAULT_CLIENT_CERT']),
         ),
         client_key=dict(
             type='path',
-            fallback=(env_fallback, ['VAULT_CLIENT_KEY']),
+            fallback=(env_fallback, ['BAO_CLIENT_KEY', 'VAULT_CLIENT_KEY']),
         ),
         timeout=dict(
             type='int',

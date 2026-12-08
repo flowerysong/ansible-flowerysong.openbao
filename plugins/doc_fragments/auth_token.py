@@ -22,6 +22,7 @@ options:
 options:
   token:
     env:
+      - name: BAO_TOKEN
       - name: VAULT_TOKEN
     ini:
       - section: openbao

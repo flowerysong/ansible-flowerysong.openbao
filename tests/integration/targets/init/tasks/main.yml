@@ -4,7 +4,7 @@
     openbao_init: false
 
 - environment:
-    VAULT_ADDR: "{{ openbao_addr }}"
+    BAO_ADDR: "{{ openbao_addr }}"
   block:
     - name: Pretend to initialize OpenBao
       flowerysong.openbao.init:

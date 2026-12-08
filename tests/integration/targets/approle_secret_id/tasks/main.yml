@@ -2,8 +2,8 @@
     name: setup_openbao
 
 - environment:
-    VAULT_ADDR: "{{ openbao_addr }}"
-    VAULT_TOKEN: "{{ openbao_root_token }}"
+    BAO_ADDR: "{{ openbao_addr }}"
+    BAO_TOKEN: "{{ openbao_root_token }}"
   vars:
     openbao_conf:
       openbao_addr: "{{ openbao_addr }}"

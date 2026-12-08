@@ -57,6 +57,7 @@ options:
 options:
   openbao_addr:
     env:
+      - name: BAO_ADDR
       - name: VAULT_ADDR
     ini:
       - section: openbao
@@ -83,6 +84,7 @@ options:
       - name: ansible_openbao_validate_certs
   client_cert:
     env:
+      - name: BAO_CLIENT_CERT
       - name: VAULT_CLIENT_CERT
     ini:
       - section: openbao
@@ -91,6 +93,7 @@ options:
       - name: ansible_openbao_client_cert
   client_key:
     env:
+      - name: BAO_CLIENT_KEY
       - name: VAULT_CLIENT_KEY
     ini:
       - section: openbao
