@@ -23,7 +23,7 @@ versions may or may not work.
 
 ## Supported OpenBao Versions
 
-This collection is tested against OpenBao 2.6.x. Other versions may or
+This collection is tested against OpenBao 2.7.x. Other versions may or
 may not work.
 
 ## Where's the Documentation?

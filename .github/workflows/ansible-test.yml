@@ -102,14 +102,14 @@ jobs:
           - stable-2.21
           - stable-2.22
         openbao_version:
-          - 2.6.6
+          - 2.7.3
         include:
           - python_version: 3.11
             ansible_version: stable-2.18
-            openbao_version: 2.6.6
+            openbao_version: 2.7.3
           - python_version: 3.15
             ansible_version: devel
-            openbao_version: 2.6.6
+            openbao_version: 2.7.3
     runs-on: ubuntu-latest
     steps:
       - name: Set up Python

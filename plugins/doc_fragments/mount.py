@@ -38,10 +38,13 @@ options:
     type: str
   plugin_version:
     description:
-      - Semantic version of the plugin to use, e.g. "v1.0.0"
+      - Semantic version of the plugin to use, e.g. V(v1.0.0)
       - If blank the engine will select a registered unversioned plugin, the
         best registered versioned plugin, or a built-in plugin (in that order
         of precedence.)
+      - V(latest) will automatically use the latest installed version of
+        an external plugin each time it loads. It would be nice to default to
+        this, but it can't be used with internal plugins.
     type: str
     default: ''
   options:

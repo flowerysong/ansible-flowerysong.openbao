@@ -13,15 +13,13 @@ plugin_auto_download = true
 plugin_auto_register = true
 
 plugin "auth" "aws" {
-    image       = "ghcr.io/openbao/openbao-plugin-auth-aws"
-    version     = "v0.1.1"
-    binary_name = "openbao-plugin-auth-aws"
-    sha256sum   = "7a77057e62973c1aae6035f52110e3302605a47b622756d954915b7b55eca10c"
+    image = "ghcr.io/openbao/openbao-plugin-auth-aws:v0.1.2@sha256:bd17aee90584851f427cbed1d4effa91ea53ce713c9b9d8568620328d843d919"
+}
+
+plugin "auth" "ldap" {
+    image = "ghcr.io/openbao/openbao-plugin-auth-ldap:v0.2.0@sha256:5558107754c107961267e62ca6c64d27faf8b7f2c3db36195393d5397a83fbb8"
 }
 
 plugin "secret" "aws" {
-    image       = "ghcr.io/openbao/openbao-plugin-secrets-aws"
-    version     = "v0.3.0-beta20260326"
-    binary_name = "openbao-plugin-secrets-aws"
-    sha256sum   = "9aaa8f2597f1bfa98a727a6230d9c7f62f096e1d25607fab3a9f9cc8ce48af7a"
+    image = "ghcr.io/openbao/openbao-plugin-secrets-aws:v0.3.3@sha256:d930da29a004415c489c4d242a1985d211ca8b507887e35aa097719d95f6e574"
 }

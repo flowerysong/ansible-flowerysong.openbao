@@ -82,9 +82,7 @@ class OpenBaoMountModule:
         for key in self.config_spec.keys():
             val = self.params[key]
             if val is not None:
-                if 'config' not in payload:
-                    payload['config'] = {}
-                payload['config'][key] = val
+                payload.setdefault('config', {})[key] = val
 
         if self.params['options']:
             # FIXME: options is really annoying and obtuse; the only usage
@@ -96,6 +94,8 @@ class OpenBaoMountModule:
         mount_path = f'{self.base_path}/{path}'
         if not mount:
             changed = True
+            # plugin_version goes in config during creation. Yay.
+            payload.setdefault('config', {})['plugin_version'] = payload.pop('plugin_version')
             if not self.module.check_mode:
                 self.client.post(mount_path, data=payload)
                 mount = self._get_mount(path)
