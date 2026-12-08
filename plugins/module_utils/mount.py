@@ -39,9 +39,7 @@ class OpenBaoMountModule:
                 type=dict(),
                 description=dict(default=''),
                 options=dict(type='dict'),
-                local=dict(type='bool', default=False),
                 plugin_version=dict(default=''),
-                seal_wrap=dict(type='bool', default=False),
             )
         )
 
@@ -74,9 +72,11 @@ class OpenBaoMountModule:
 
         changed = False
         payload = {
+            'local': False,
             'options': {},
+            'seal_wrap': False,
         }
-        for key in ('type', 'description', 'local', 'seal_wrap', 'plugin_version'):
+        for key in ('type', 'description', 'plugin_version'):
             payload[key] = self.params[key]
 
         for key in self.config_spec.keys():

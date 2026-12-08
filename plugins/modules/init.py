@@ -35,11 +35,6 @@ options:
     description:
       - A PGP public key to use for encrypting the root token.
     type: str
-  stored_shares:
-    description:
-      - Number of shares to store in the HSM for auto-unsealing.
-      - B(UNTESTED)
-    type: int
   recovery_shares:
     description:
       - Number of shares to split the recovery key into.
@@ -83,7 +78,6 @@ def main():
         secret_threshold=dict(type='int', default=1, no_log=False),
         pgp_keys=dict(type='list', elements='str', no_log=False),
         root_token_pgp_key=dict(type='str', no_log=False),
-        stored_shares=dict(type='int'),
         recovery_shares=dict(type='int'),
         recovery_threshold=dict(type='int'),
         recovery_pgp_keys=dict(type='list', elements='str', no_log=False),

@@ -48,18 +48,6 @@ options:
     description:
       - Options to pass to the engine.
     type: dict
-  local:
-    description:
-      - Whether this mount is cluster-wide or local to this node.
-      - B(UNTESTED)
-    type: bool
-    default: false
-  seal_wrap:
-    description:
-      - Enable seal wrapping.
-      - B(UNTESTED)
-    type: bool
-    default: false
   force_no_cache:
     description:
       - Disable caching.

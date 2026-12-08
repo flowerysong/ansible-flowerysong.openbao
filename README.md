@@ -26,9 +26,6 @@ versions may or may not work.
 This collection is tested against OpenBao 2.6.x. Other versions may or
 may not work.
 
-Some plugin interfaces include features that were originally specific
-to Vault Enterprise and are not yet covered by tests.
-
 ## Where's the Documentation?
 
 Documentation is not available online. If you have the collection
