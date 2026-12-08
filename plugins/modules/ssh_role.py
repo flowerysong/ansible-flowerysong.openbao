@@ -28,7 +28,7 @@ options:
   allowed_users:
     description:
       - Users for which this role can sign keys.
-      - Defaults to I(default_user) if this is not set and I(default_user) is.
+      - Defaults to O(default_user) if this is not set and O(default_user) is.
     type: list
     elements: str
   allowed_domains:
@@ -39,13 +39,13 @@ options:
   ttl:
     description:
       - Default length of time the certificate will be valid, in seconds.
-      - C(0) will use the system default.
+      - V(0) will use the system default.
     type: int
     default: 0
   max_ttl:
     description:
       - Maximum length of time a certificate can be valid, in seconds.
-      - C(0) will use the system default.
+      - V(0) will use the system default.
     type: int
     default: 0
   allowed_critical_options:
@@ -73,23 +73,23 @@ options:
   allow_user_certificates:
     description:
       - Allows this role to sign user certificates.
-      - Either this or I(allow_host_certificates) must be C(true) when I(state=present).
+      - Either this or O(allow_host_certificates) must be V(true) when O(state=present).
     type: bool
     default: false
   allow_host_certificates:
     description:
       - Allows this role to sign host certificates.
-      - Either this or I(allow_user_certificates) must be C(true) when I(state=present).
+      - Either this or O(allow_user_certificates) must be V(true) when O(state=present).
     type: bool
     default: false
   allow_bare_domains:
     description:
-      - Allows this role to sign host certificates for the domains specified in I(allowed_domains).
+      - Allows this role to sign host certificates for the domains specified in O(allowed_domains).
     type: bool
     default: false
   allow_subdomains:
     description:
-      - Allows this role to sign host certificates for subdomains of the domains specified in I(allowed_domains).
+      - Allows this role to sign host certificates for subdomains of the domains specified in O(allowed_domains).
     type: bool
     default: false
   allow_user_key_ids:
@@ -111,7 +111,7 @@ options:
   algorithm_signer:
     description:
       - Algorithm to use when signing certificates.
-      - Note that the default of C(rsa-sha2-512) is different from the upstream default.
+      - Note that the default of V(rsa-sha2-512) is different from the upstream default.
     type: str
     choices:
       - ssh-rsa

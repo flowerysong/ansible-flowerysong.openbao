@@ -100,7 +100,7 @@ options:
   bindpass:
     type: str
     description:
-      - Password for I(binddn).
+      - Password for O(binddn).
   userdn:
     type: str
     description:
@@ -152,9 +152,9 @@ options:
     type: str
     default: cn
     description:
-      - LDAP attribute of objects returned by I(groupfilter) which should be
+      - LDAP attribute of objects returned by O(groupfilter) which should be
         used as the group name(s).
-      - If the search returns user objects, this should be something like C(memberOf).
+      - If the search returns user objects, this should be something like V(memberOf).
   use_token_groups:
     type: bool
     default: false

@@ -29,8 +29,8 @@ options:
     required: false
     description:
       - SecretID to manage.
-      - Can be used with I(state=present) to manage "custom" SecretIDs.
-      - Required if I(state=absent).
+      - Can be used with O(state=present) to manage "custom" SecretIDs.
+      - Required if O(state=absent).
   role_name:
     type: str
     required: true
@@ -55,14 +55,14 @@ options:
       - secret_id_bound_cidrs
     description:
       - CIDR blocks that are allowed to authenticate using this SecretID.
-      - If C(secret_id_bound_cidrs) is set on the role, this must be a subset of those blocks.
+      - If O(secret_id_bound_cidrs) is set on the role, this must be a subset of those blocks.
   token_bound_cidrs:
     type: list
     elements: str
     default: []
     description:
       - CIDR blocks that are allowed to use tokens generated using this SecretID.
-      - If C(token_bound_cidrs) is set on the role, this must be a subset of those blocks.
+      - If O(token_bound_cidrs) is set on the role, this must be a subset of those blocks.
 """
 
 EXAMPLES = """

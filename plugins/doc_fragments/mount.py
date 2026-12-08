@@ -34,7 +34,7 @@ options:
   type:
     description:
       - Engine to mount on this path.
-      - Required when I(state=present)
+      - Required when O(state=present)
     type: str
   plugin_version:
     description:
@@ -59,13 +59,13 @@ options:
   default_lease_ttl:
     description:
       - Default lease duration, in seconds.
-      - I(0) will use the system default.
+      - V(0) will use the system default.
     type: int
     default: 0
   max_lease_ttl:
     description:
       - Maximum lease duration, in seconds.
-      - I(0) will use the system default.
+      - V(0) will use the system default.
     type: int
     default: 0
   audit_non_hmac_request_keys:

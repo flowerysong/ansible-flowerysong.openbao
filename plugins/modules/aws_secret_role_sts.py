@@ -11,8 +11,9 @@ author: "Paul Arthur (@flowerysong)"
 short_description: Manage AWS STS secret roles in OpenBao
 description:
   - Manage AWS STS secret roles in OpenBao.
-  - The underlying API is the same one used by C(aws_secret_role_iam), so either
-    module can delete roles created by the other.
+  - The underlying API is the same one used by
+    M(flowerysong.openbao.aws_secret_role_iam), so either module can delete
+    roles created by the other.
 seealso:
   - module: flowerysong.openbao.aws_secret_role_iam
 version_added: 0.2.0
@@ -44,13 +45,13 @@ options:
     type: list
     elements: str
     description:
-      - IAM groups whose permissions will be combined with I(policy_arns) and I(policy_document).
+      - IAM groups whose permissions will be combined with O(policy_arns) and O(policy_document).
   role_arns:
     type: list
     elements: str
     description:
       - AWS roles this OpenBao role is allowed to assume.
-      - Required when I(credential_type=assumed_role).
+      - Required when O(credential_type=assumed_role).
   default_sts_ttl:
     type: str
     description:

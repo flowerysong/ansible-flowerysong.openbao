@@ -36,7 +36,7 @@ options:
     default: 0
     description:
       - Number of times any particular SecretID can be used to authenticate.
-      - C(0) is unlimited.
+      - V(0) is unlimited.
   secret_id_ttl:
     type: int
     default: 0

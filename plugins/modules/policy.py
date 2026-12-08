@@ -33,9 +33,9 @@ options:
     description:
       - Policy document, as either a valid HCL string or a dictionary value.
       - This module does not attempt to parse HCL and compare the actual policy
-        dictionary, so structurally identical policies can result in a
-        C(changed) result.
-      - Required when I(state=present)
+        dictionary, so structurally identical policies can still result in an
+        update.
+      - Required when O(state=present)
     type: raw
 """
 

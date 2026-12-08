@@ -38,7 +38,7 @@ options:
     default: 0
     description:
       - Explicit max TTL for generated tokens.
-      - This is a hard cap even if I(token_ttl) and I(token_max_ttl) would
+      - This is a hard cap even if O(token_ttl) and O(token_max_ttl) would
         still allow a renewal.
   token_no_default_policy:
     type: bool
@@ -46,13 +46,13 @@ options:
     description:
       - Disable adding the default policy to generated tokens.
       - Normally this policy is added in addition to the explicit policies in
-        I(token_policies).
+        O(token_policies).
   token_num_uses:
     type: int
     default: 0
     description:
       - The maximum number of times a generated token can be used.
-      - C(0) is unlimited.
+      - V(0) is unlimited.
       - If this is set to a non-zero value the token will not be able to create
         child tokens.
   token_period:
@@ -63,7 +63,7 @@ options:
   token_type:
     description:
       - Type of token that should be returned.
-      - C(default) uses the setting from the mount.
+      - V(default) uses the setting from the mount.
     type: str
     choices:
       - default

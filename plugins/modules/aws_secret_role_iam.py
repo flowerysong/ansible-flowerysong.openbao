@@ -11,8 +11,9 @@ author: "Paul Arthur (@flowerysong)"
 short_description: Manage AWS iam_user secret roles in OpenBao
 description:
   - Manage AWS iam_user secret roles in OpenBao.
-  - The underlying API is the same one used by C(aws_secret_role_sts), so either
-    module can delete roles created by the other.
+  - The underlying API is the same one used by
+    M(flowerysong.openbao.aws_secret_role_sts), so either module can delete
+    roles created by the other.
 seealso:
   - module: flowerysong.openbao.aws_secret_role_sts
 version_added: 0.2.0
@@ -41,7 +42,7 @@ options:
     type: list
     elements: str
     description:
-      - Tags to add to created users..
+      - Tags to add to created users.
       - Each tag should be represented as a C(key=value) string.
   user_path:
     type: str

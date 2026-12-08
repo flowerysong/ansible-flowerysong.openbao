@@ -24,24 +24,24 @@ options:
     default: ansible-httpget
   use_proxy:
     description:
-      - If C(no), it will not use a proxy, even if one is defined in an environment variable on the target hosts.
+      - If V(false) a proxy will not be used, even if one is defined in an environment variable on the target hosts.
     type: bool
-    default: yes
+    default: true
   validate_certs:
     description:
-      - If C(no), TLS certificates will not be validated.
+      - If V(false) TLS certificates will not be validated.
       - This should only be used on personally controlled sites using self-signed certificates.
     type: bool
-    default: yes
+    default: true
   client_cert:
     description:
       - PEM formatted certificate chain file to be used for TLS client authentication.
-      - This file can also include the key as well, and if the key is included, C(client_key) is not required.
+      - This file can also include the key as well, and if the key is included, O(client_key) is not required.
     type: path
   client_key:
     description:
       - PEM formatted file that contains your private key to be used for TLS client authentication.
-      - If C(client_cert) contains both the certificate and key, this option is not required.
+      - If O(client_cert) contains both the certificate and key, this option is not required.
     type: path
   timeout:
     description:

@@ -26,56 +26,56 @@ options:
     elements: str
     description:
       - Constrains authenticating instances based on AMI ID.
-      - Requires I(inferred_entity_type=ec2_instance).
+      - Requires O(inferred_entity_type=ec2_instance).
   bound_account_id:
     type: list
     elements: str
     description:
       - Constrains authenticating instances based on account ID.
-      - Requires I(inferred_entity_type=ec2_instance).
+      - Requires O(inferred_entity_type=ec2_instance).
   bound_region:
     type: list
     elements: str
     description:
       - Constrains authenticating instances based on launch region.
-      - Requires I(inferred_entity_type=ec2_instance).
+      - Requires O(inferred_entity_type=ec2_instance).
       - The documentation claims that this is checked by the iam auth type when inferencing is enabled, but inferencing is single-region...
   bound_vpc_id:
     type: list
     elements: str
     description:
       - Constrains authenticating instances based on VPC ID.
-      - Requires I(inferred_entity_type=ec2_instance).
+      - Requires O(inferred_entity_type=ec2_instance).
   bound_subnet_id:
     type: list
     elements: str
     description:
       - Constrains authenticating instances based on subnet ID.
-      - Requires I(inferred_entity_type=ec2_instance).
+      - Requires O(inferred_entity_type=ec2_instance).
   bound_iam_role_arn:
     type: list
     elements: str
     description:
       - Constrains authenticating instances based on IAM role.
-      - Requires I(inferred_entity_type=ec2_instance).
+      - Requires O(inferred_entity_type=ec2_instance).
   bound_iam_instance_profile_arn:
     type: list
     elements: str
     description:
       - Constrains authenticating instances based on IAM instance profile.
-      - Requires I(inferred_entity_type=ec2_instance).
+      - Requires O(inferred_entity_type=ec2_instance).
   bound_ec2_instance_id:
     type: list
     elements: str
     description:
       - Constrains authenticating instances based on instance ID.
-      - Requires I(inferred_entity_type=ec2_instance).
+      - Requires O(inferred_entity_type=ec2_instance).
   bound_iam_principal_arn:
     type: list
     elements: str
     description:
       - Constrains authentication based on IAM principal.
-      - If I(resolve_aws_unique_ids=false) then non-wildcard role ARNs must
+      - If O(resolve_aws_unique_ids=false) then non-wildcard role ARNs must
         omit any path components
         (`arn:aws:iam::123456789012:role/some/path/to/MyRoleName`
         becomes `arn:aws:iam::123456789012:role/MyRoleName`).
@@ -86,16 +86,16 @@ options:
     description:
       - Enables additional constraints by telling OpenBao to assume that the
         authenticating entity is an EC2 instance.
-      - Requires I(inferred_aws_region)
+      - Requires O(inferred_aws_region)
   inferred_aws_region:
     type: str
     description:
-      - Region to search for instances when I(inferred_entity_type=ec2_instance).
+      - Region to search for instances when O(inferred_entity_type=ec2_instance).
   resolve_aws_unique_ids:
     type: bool
     default: true
     description:
-      - Resolves non-wildcard values from I(bound_iam_pricipal_arn) to unique
+      - Resolves non-wildcard values from O(bound_iam_principal_arn) to unique
         IDs, so that principals which are destroyed and recreated do not
         continue to receive the old privileges.
 """

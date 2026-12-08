@@ -20,8 +20,8 @@ options:
   token_type:
     description:
       - Type of token that should be returned.
-      - C(default-service) and C(default-batch) set a default that can be
-        overridden by the auth method, while C(service) and C(batch) take
+      - V(default-service) and V(default-batch) set a default that can be
+        overridden by the auth method, while V(service) and V(batch) take
         precedence over the auth method's preference.
     type: str
     choices:

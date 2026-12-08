@@ -19,7 +19,7 @@ options:
   state:
     description:
       - Desired seal state.
-      - If OpenBao is sealed, I(state=sealed) will reset any unsealing progress that has been made.
+      - If OpenBao is sealed, O(state=sealed) will reset any unsealing progress that has been made.
     type: str
     choices:
       - sealed
@@ -33,7 +33,7 @@ options:
   key:
     description:
       - Primary key or key share(s) to use for unsealing.
-      - Required if I(state=unsealed)
+      - Required if O(state=unsealed)
     type: list
     elements: str
     aliases:

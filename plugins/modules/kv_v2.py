@@ -37,7 +37,7 @@ options:
   value:
     description:
       - Data to write.
-      - Required if I(state=present).
+      - Required if O(state=present).
     type: dict
   cas:
     description:
